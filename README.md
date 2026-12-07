@@ -1,9 +1,7 @@
 # DELE Lab
 
-Personal DELE study PWA using Feynman teach-back and Socratic prompts.
+Personal DELE exam-preparation PWA using Feynman teach-back and Socratic questions.
 
-## Deploy
+**Live site:** https://soyperry.github.io/dele-study-lab/pwa/
 
-This repository is private. GitHub Pages for personal GitHub Free repositories requires a public repository; a private repo alone does not make a Pages site private. To keep it personally accessible, run it locally or use a private hosting service with access control.
-
-The `pwa/` directory contains the PWA entry point, manifest and service worker. Serve it over HTTPS (or localhost) to enable installation and offline shell caching. For iPhone/iPad, use Safari Share → Add to Home Screen. Study progress is device-local.
+The site is public. On iPhone/iPad, open in Safari and choose Share → Add to Home Screen. On Mac, use the browser's install/Add to Dock option. Visit once online so the service worker can cache the app shell for offline use. Progress remains local to each browser and does not sync across devices.
